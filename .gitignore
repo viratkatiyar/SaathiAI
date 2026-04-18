@@ -1,18 +1,23 @@
+# Saathi AI - Ignore List
+
 # Compiled binaries
-*.exe
+engine
 *.o
+*.exe
 *.out
-a.out
 
-# Build directories
-build/
-bin/
+# Ollama local setup
+ollama
+ollama.tgz
+ollama.zip
+libggml*
+mlx_metal*
 
-# IDE files
+# IDE & OS
+.DS_Store
 .vscode/
 .idea/
 *.user
 
-# OS files
-.DS_Store
-Thumbs.db
+# Git internals
+.git_old/
