@@ -30,8 +30,6 @@ graph TD
     E --> F[Semantic Search / RAG]
 ```
 
----
-
 ## Deployment Guide
 
 ### Prerequisites
@@ -63,15 +61,11 @@ graph TD
 4. **Access the interface**:
    Open `http://localhost:8080` in your browser.
 
----
-
 ## System Architecture
 
 - `main.cpp`: Core C++ implementation of indexing algorithms and REST API.
 - `httplib.h`: Lightweight HTTP header for C++ server communication.
 - `index.html`: Responsive frontend for data visualization and query execution.
-
----
 
 ## Author
 **Virat Katiyar**  
